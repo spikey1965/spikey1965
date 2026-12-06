@@ -8,6 +8,12 @@ A nightly health check for Plex, Jellyfin and Emby with Radarr and Sonarr. It fi
 
 **[Try the live demo](https://librarydoctor.uk/demo/)** · [Install it](https://librarydoctor.uk/install/) · [Code](https://github.com/spikey1965/library-doctor) · [Discord](https://discord.gg/rmuKypgFgB)
 
+### 🤖 Buddy
+
+Control Roborock vacuums from your phone or computer without Home Assistant. It's a small Docker app with maps, room cleaning, schedules and notifications. It's free and open source, and still in beta.
+
+[Setup guide](https://mymediabuild.uk/roborock-app-docker/) · [Code](https://github.com/spikey1965/buddy-app)
+
 ### 🏠 Home Assistant cards
 
 | Card | For |
@@ -18,7 +24,9 @@ A nightly health check for Plex, Jellyfin and Emby with Radarr and Sonarr. It fi
 | [Roborock Buddy](https://github.com/spikey1965/ha-roborock-buddy-card) | Roborock vacuums |
 | [Frigate Timeline](https://github.com/spikey1965/ha-frigate-timeline-card) | Frigate cameras |
 | [NAS Bays](https://github.com/spikey1965/ha-nas-bays) | TrueNAS |
-| [Kid Watch](https://github.com/spikey1965/ha-kid-watch) | Screen time and parental controls |
+| [3D Home Designer](https://github.com/spikey1965/ha-3d-home-designer) | Your home as a live 3D floor plan |
+| [Radiator](https://github.com/spikey1965/ha-radiator-card) | Smart radiator valves and heating |
+| [Kid Watch](https://github.com/spikey1965/ha-kid-watch) (beta) | Screen time and parental controls |
 | [GE](https://github.com/spikey1965/ha-ge-appliance-card) (beta) | GE washers and dryers |
 | [Candy](https://github.com/spikey1965/ha-candy-appliance-card) (beta) | Candy Simply-Fi washers and dryers |
 
